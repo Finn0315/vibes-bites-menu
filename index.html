@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080808">
+  <title>Vibes & Bites · Menú Digital</title>
+  <style>
+    :root{
+      --bg:#070707;
+      --panel:#111;
+      --text:#fff;
+      --muted:#cfcfcf;
+      --orange:#ff6a00;
+      --yellow:#ffd338;
+      --green:#9cff00;
+      --line:rgba(255,106,0,.5);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+      background:
+        radial-gradient(circle at 50% 0%, rgba(255,106,0,.17), transparent 32%),
+        var(--bg);
+      color:var(--text);
+    }
+    .wrap{width:min(100%,980px);margin:auto;padding:18px 14px 40px}
+    header{text-align:center;padding:22px 10px 12px}
+    .brand{
+      margin:0;
+      font-size:clamp(38px,9vw,78px);
+      line-height:1;
+      letter-spacing:.5px;
+      color:#fff;
+      text-shadow:
+        0 0 3px #fff,
+        0 0 8px var(--orange),
+        0 0 20px var(--orange);
+    }
+    .brand span{color:var(--orange)}
+    .tag{
+      margin:12px 0 0;
+      font-weight:800;
+      letter-spacing:2px;
+      font-size:clamp(13px,3.4vw,20px)
+    }
+    .tag i{color:var(--orange);font-style:normal}
+    .intro{color:var(--muted);margin:12px auto 0;max-width:680px;font-size:15px}
+    .actions{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:10px;
+      margin:22px 0;
+    }
+    .btn{
+      display:flex;
+      min-height:58px;
+      align-items:center;
+      justify-content:center;
+      gap:8px;
+      padding:12px 10px;
+      border:1px solid var(--line);
+      border-radius:14px;
+      background:linear-gradient(180deg,#171717,#0d0d0d);
+      color:white;
+      text-decoration:none;
+      font-weight:800;
+      box-shadow:0 0 14px rgba(255,106,0,.12);
+    }
+    .btn:active{transform:scale(.98)}
+    .lang{
+      display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:4px 0 20px
+    }
+    .pill{
+      border:1px solid #343434;background:#111;color:#fff;border-radius:999px;
+      padding:8px 13px;font-weight:700;cursor:pointer
+    }
+    .pill.active{border-color:var(--orange);color:var(--yellow)}
+    .section{
+      background:rgba(17,17,17,.88);
+      border:1px solid rgba(255,106,0,.35);
+      border-radius:18px;
+      padding:12px;
+      margin:16px 0;
+      box-shadow:0 0 22px rgba(255,106,0,.09);
+    }
+    .section h2{
+      margin:4px 4px 12px;
+      font-size:clamp(22px,5vw,34px);
+      color:var(--yellow);
+      text-shadow:0 0 10px rgba(255,211,56,.28)
+    }
+    .menu-img{
+      width:100%;height:auto;display:block;border-radius:12px;background:#000;
+    }
+    .hint{font-size:13px;color:#aaa;text-align:center;margin:10px 0 2px}
+    footer{
+      text-align:center;color:#aaa;font-size:13px;padding-top:16px
+    }
+    .phone{color:var(--green);font-weight:800}
+    @media(max-width:640px){
+      .actions{grid-template-columns:1fr}
+      .wrap{padding-left:10px;padding-right:10px}
+      .section{padding:8px;border-radius:14px}
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1 class="brand">Vibes <span>&</span> Bites</h1>
+      <div class="tag">BAR <i>•</i> TAPES <i>•</i> BEGUDES <i>•</i> CAFÉ</div>
+      <p class="intro" data-ca="Consulta la nostra carta, truca'ns o troba'ns al mapa."
+         data-es="Consulta nuestra carta, llámanos o encuéntranos en el mapa."
+         data-en="Browse our menu, call us or find us on the map.">
+         Consulta la nostra carta, truca'ns o troba'ns al mapa.
+      </p>
+    </header>
+
+    <nav class="actions">
+      <a class="btn" href="tel:+34663522520">📞 <span data-ca="Trucar" data-es="Llamar" data-en="Call">Trucar</span></a>
+      <a class="btn" href="https://www.instagram.com/vibesbites2026/" target="_blank" rel="noopener">📸 Instagram</a>
+      <a class="btn" href="https://maps.app.goo.gl/npYGGn3ua7AKtYCNA?g_st=ic" target="_blank" rel="noopener">📍 <span data-ca="Com arribar" data-es="Cómo llegar" data-en="Directions">Com arribar</span></a>
+    </nav>
+
+    <div class="lang" aria-label="Language selector">
+      <button class="pill active" data-lang="ca">Català</button>
+      <button class="pill" data-lang="es">Español</button>
+      <button class="pill" data-lang="en">English</button>
+    </div>
+
+    <section class="section">
+      <h2 data-ca="🍔 Menjar · Ofertes" data-es="🍔 Comida · Ofertas" data-en="🍔 Food · Offers">🍔 Menjar · Ofertes</h2>
+      <img class="menu-img" src="menu-food.jpeg" alt="Vibes & Bites food menu">
+      <p class="hint" data-ca="Toca la imatge per ampliar-la." data-es="Toca la imagen para ampliarla." data-en="Tap the image to enlarge.">Toca la imatge per ampliar-la.</p>
+    </section>
+
+    <section class="section">
+      <h2 data-ca="🍹 Begudes · Cafès · Còctels" data-es="🍹 Bebidas · Cafés · Cócteles" data-en="🍹 Drinks · Coffee · Cocktails">🍹 Begudes · Cafès · Còctels</h2>
+      <img class="menu-img" src="menu-drinks.jpeg" alt="Vibes & Bites drinks menu">
+      <p class="hint" data-ca="Toca la imatge per ampliar-la." data-es="Toca la imagen para ampliarla." data-en="Tap the image to enlarge.">Toca la imatge per ampliar-la.</p>
+    </section>
+
+    <footer>
+      <div>Vibes & Bites · <span class="phone">663 522 520</span></div>
+      <div style="margin-top:5px">@vibesbites2026</div>
+    </footer>
+  </main>
+
+  <script>
+    const pills = document.querySelectorAll('.pill');
+    pills.forEach(btn => btn.addEventListener('click', () => {
+      const lang = btn.dataset.lang;
+      pills.forEach(x => x.classList.toggle('active', x === btn));
+      document.documentElement.lang = lang;
+      document.querySelectorAll(`[data-${lang}]`).forEach(el => {
+        el.textContent = el.dataset[lang];
+      });
+    }));
+
+    document.querySelectorAll('.menu-img').forEach(img => {
+      img.addEventListener('click', () => window.open(img.src, '_blank'));
+    });
+  </script>
+</body>
+</html>
